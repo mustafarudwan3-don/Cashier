@@ -1,0 +1,33 @@
+// صور افتراضية للأصناف
+const defaultImages = {
+    default: 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iI2YwZjBmMCIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIGZpbGw9IiM5OTkiPmxhIHRvZ2E8L3RleHQ+PC9zdmc+',
+    main: 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iI2YwZjBmMCIvPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iNzAiIGZpbGw9IiNmZmNjMDAiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9IjUwIiBmaWxsPSIjZmY5OTAwIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZG9taW5hbnQtYmFzZWxpbmU9Im1pZGRsZSIgZmlsbD0iIzMzMyI+وجبة رئيسية</dGV4dD48L3N2Zz4=',
+    appetizers: 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iI2YwZjBmMCIvPjxyZWN0IHg9IjQwIiB5PSI2MCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSI4MCIgZmlsbD0iI2FhZTA4MCIgcng9IjEwIiByeT0iMTAiLz48Y2lyY2xlIGN4PSI3MCIgY3k9IjEwMCIgcj0iMjAiIGZpbGw9IiNmZmZmZmYiLz48Y2lyY2xlIGN4PSIxMzAiIGN5PSIxMDAiIHI9IjIwIiBmaWxsPSIjZmZmZmZmIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZG9taW5hbnQtYmFzZWxpbmU9Im1pZGRsZSIgZmlsbD0iIzMzMyI+مقبلات</dGV4dD48L3N2Zz4=',
+    drinks: 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iI2YwZjBmMCIvPjxwYXRoIGQ9Ik03MCw1MCBMNzAsNjAgTDEzMCw2MCBMMTMwLDUwIEw3MCw1MCBaIiBmaWxsPSIjY2NjIi8+PHBhdGggZD0iTTcwLDYwIEw4MCwxNTAgTDEyMCwxNTAgTDEzMCw2MCBMNzAsNjAgWiIgZmlsbD0iIzMzY2NmZiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI1MCUiIHk9IjUwJSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIiBmaWxsPSIjMzMzIj5مشروبات</dGV4dD48L3N2Zz4=',
+    desserts: 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iI2YwZjBmMCIvPjxwYXRoIGQ9Ik01MCw4MCBDNTAsNjAgODAsNDAgMTAwLDQwIEMxMjAsNDAgMTUwLDYwIDE1MCw4MCBDMTUwLDEwMCAxMjAsMTIwIDEwMCwxMjAgQzgwLDEyMCA1MCwxMDAgNTAsODAgWiIgZmlsbD0iI2ZmY2NjYyIvPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjcwIiByPSIxMCIgZmlsbD0iI2ZmMDAwMCIvPjx0ZXh0IHg9IjUwJSIgeT0iNzUlIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIGZpbGw9IiMzMzMiPحلويات</dGV4dD48L3N2Zz4='
+};
+
+// تحديث ملف menu.js لاستخدام الصور الحقيقية مع الافتراضية كاحتياطي
+const updateMenuItems = () => {
+    const allItems = getAllItems();
+    
+    // عرض الأصناف المحدثة مباشرة من menu.js
+    displayMenuItems(allItems);
+};
+
+// استدعاء الدالة عند تحميل الصفحة
+document.addEventListener('DOMContentLoaded', () => {
+    // تهيئة قائمة الطعام
+    initMenu();
+    
+    // تهيئة سلة التسوق
+    initCart();
+    
+    // تهيئة وظائف الفاتورة
+    initReceipt();
+    
+    // تحديث الأصناف بالصور الافتراضية
+    updateMenuItems();
+    
+    console.log('تم تهيئة نظام كاشير المطعم بنجاح!');
+});

@@ -1,0 +1,109 @@
+/* تنسيقات التجاوب مع أحجام الشاشات المختلفة */
+
+/* للشاشات المتوسطة (أقل من 1200 بكسل) */
+@media (max-width: 1200px) {
+    .menu-items {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+}
+
+/* للشاشات الصغيرة (أقل من 992 بكسل) */
+@media (max-width: 992px) {
+    .main-content {
+        flex-direction: column;
+    }
+    
+    .menu-section {
+        flex: 1;
+        border-left: none;
+        border-bottom: 1px solid #ddd;
+        max-height: 60vh;
+    }
+    
+    .order-section {
+        flex: 1;
+    }
+}
+
+/* للشاشات الصغيرة جداً (أقل من 768 بكسل) */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    
+    .user-info {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .categories {
+        padding: 10px;
+    }
+    
+    .category-btn {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+    
+    .menu-items {
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+        gap: 10px;
+    }
+    
+    .menu-item-image {
+        height: 100px;
+    }
+    
+    .modal-content {
+        width: 95%;
+    }
+}
+
+/* للشاشات الصغيرة جداً (أقل من 576 بكسل) */
+@media (max-width: 576px) {
+    .menu-items {
+        grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    }
+    
+    .menu-item-info {
+        padding: 5px;
+    }
+    
+    .menu-item-name {
+        font-size: 14px;
+    }
+    
+    .menu-item-price {
+        font-size: 12px;
+    }
+    
+    .order-actions {
+        flex-direction: column;
+    }
+    
+    .payment-options {
+        flex-direction: column;
+    }
+}
+
+/* تحسينات للشاشات اللمسية */
+@media (pointer: coarse) {
+    .btn, .category-btn, .payment-btn, .quantity-btn, .menu-item {
+        min-height: 44px; /* الحد الأدنى لارتفاع عناصر اللمس */
+    }
+    
+    .menu-items {
+        gap: 12px;
+    }
+    
+    .quantity-btn {
+        width: 44px;
+        height: 44px;
+    }
+    
+    input[type="text"] {
+        height: 44px;
+    }
+}
